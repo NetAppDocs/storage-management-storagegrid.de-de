@@ -7,7 +7,7 @@ summary: Bevor Sie einen Supportfall beim technischen Support von NetApp eröffn
 = Für Support registrieren
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -94,7 +94,7 @@ Wenn Sie NetApp noch nicht kennen und kein NSS-Konto haben, befolgen Sie die nac
 . Wählen Sie oben rechts in der Konsole das Hilfesymbol und dann *Support* aus.
 . Suchen Sie auf der Support-Registrierungsseite nach der Seriennummer Ihrer Konto-ID.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-serial-number.png["Ein Screenshot des Hilfemenüs, in dem „Support“ die erste aufgeführte Option ist."]
+image:screenshot-serial-number.png["Ein Screenshot des Hilfemenüs, in dem „Support“ die erste aufgeführte Option ist."]
 
 . Navigieren Sie zu https://register.netapp.com["Support-Registrierungssite von NetApp"^] und wählen Sie *Ich bin kein registrierter NetApp -Kunde*.
 . Füllen Sie die Pflichtfelder (mit roten Sternchen gekennzeichnet) aus.
@@ -149,7 +149,7 @@ Diese NSS-Anmeldeinformationen sind mit Ihrer spezifischen Konsolenkonto-ID verk
 .Schritte
 . Wählen Sie oben rechts in der Konsole das Hilfesymbol und dann *Support* aus.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-help-support.png["Ein Screenshot des Hilfemenüs, in dem „Support“ die erste aufgeführte Option ist."]
+image:screenshot-help-support.png["Ein Screenshot des Hilfemenüs, in dem „Support“ die erste aufgeführte Option ist."]
 
 . Wählen Sie *NSS-Verwaltung > NSS-Konto hinzufügen*.
 . Wenn Sie dazu aufgefordert werden, wählen Sie *Weiter*, um zu einer Microsoft-Anmeldeseite weitergeleitet zu werden.
@@ -174,9 +174,9 @@ Dasselbe gilt, wenn Sie bereits über NSS-Konten auf Kundenebene verfügen und v
 
 ** Nach erfolgreicher Anmeldung speichert NetApp den NSS-Benutzernamen.
 +
-Dies ist eine systemgenerierte ID, die Ihrer E-Mail-Adresse zugeordnet ist. Auf der Seite *NSS Management* können Sie Ihre E-Mail-Adresse über das image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["Ein Symbol mit drei horizontalen Punkten"] Menü anzeigen.
+Dies ist eine systemgenerierte ID, die Ihrer E-Mail-Adresse zugeordnet ist. Auf der Seite *NSS Management* können Sie Ihre E-Mail-Adresse über das image:icon-nss-menu.png["Ein Symbol mit drei horizontalen Punkten"] Menü anzeigen.
 
-** Wenn Sie Ihre Anmelde-Credential-Tokens jemals aktualisieren müssen, gibt es im image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["Ein Symbol mit drei horizontalen Punkten"] Menü auch die Option *Anmeldeinformationen aktualisieren*.
+** Wenn Sie Ihre Anmelde-Credential-Tokens jemals aktualisieren müssen, gibt es im image:icon-nss-menu.png["Ein Symbol mit drei horizontalen Punkten"] Menü auch die Option *Anmeldeinformationen aktualisieren*.
 +
 Bei Verwendung dieser Option werden Sie aufgefordert, sich erneut anzumelden. Beachten Sie, dass das Token für diese Konten nach 90 Tagen abläuft. Sie werden durch eine entsprechende Benachrichtigung darauf aufmerksam gemacht.
 
